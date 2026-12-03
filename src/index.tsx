@@ -5,6 +5,8 @@ const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
 
+console.log(import.meta.env);
+
 root.render(
   <React.StrictMode>
     <h1>Hello, World!</h1>

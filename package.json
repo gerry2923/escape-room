@@ -3,7 +3,7 @@
   "version": "12.0.0",
   "type": "module",
   "scripts": {
-    "start": "vite",
+    "start": "vite --open",
     "build": "tsc && vite build",
     "lint": "eslint src --ext ts,tsx",
     "preview": "vite preview",
@@ -43,8 +43,11 @@
     "eslint-plugin-react-refresh": "0.4.1",
     "faker": "5.5.3",
     "jsdom": "22.1.0",
+    "sharp": "^0.35.6",
+    "svgo": "^4.1.0",
     "typescript": "5.0.4",
     "vite": "4.3.9",
+    "vite-plugin-image-optimizer": "^1.1.9",
     "vitest": "0.32.2"
   },
   "browserslist": {
