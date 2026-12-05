@@ -59,7 +59,7 @@ const pristine = new Pristine(form);
 
 form.addEventListener('submit', (evt) => {
     evt.preventDefault();
-    
+
     if (pristine.validate()) {
         // ....
     }
