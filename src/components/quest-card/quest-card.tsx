@@ -1,5 +1,5 @@
 import { generatePath, Link } from 'react-router-dom';
-import { AppRoute, QUEST_LEVELS_RU, QUEST_TYPES_RU } from '../../const';
+import { AppRoute, QUEST_LEVELS_RU } from '../../const';
 import { TQuest } from '../../types';
 
 type QuestCardProps = {
@@ -7,7 +7,7 @@ type QuestCardProps = {
 }
 
 function QuestCard({ quest }: QuestCardProps): JSX.Element {
-  const { id, title, type, level, previewImg, previewImgWebp, peopleMinMax } = quest;
+  const { id, title, level, previewImg, previewImgWebp, peopleMinMax } = quest;
   const [peopleMin, peopleMax] = peopleMinMax;
 
   return (
@@ -49,7 +49,7 @@ function QuestCard({ quest }: QuestCardProps): JSX.Element {
               <svg width="14" height="14" aria-hidden="true">
                 <use href="#icon-level" />
               </svg>
-              {QUEST_TYPES_RU[type]};&nbsp;{QUEST_LEVELS_RU[level]}
+              {QUEST_LEVELS_RU[level]}
             </li>
           </ul>
         </div>
