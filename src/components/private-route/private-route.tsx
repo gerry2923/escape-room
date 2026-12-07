@@ -19,9 +19,9 @@ const PrivateRoute = ({ children, onlyUnAuth = false }: TPrivateRoute) => {
 
   if (onlyUnAuth && user) {
     const state = location.state as TLocationState | null;
-    const from = state?.from?.pathname ?? AppRoute.Main;
+    const from = state?.from ?? AppRoute.Main;
 
-    return <Navigate to={ from } />;
+    return <Navigate to={ from } replace />;
   }
 
   if (!onlyUnAuth && !user) {

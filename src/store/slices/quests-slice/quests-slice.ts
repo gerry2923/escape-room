@@ -1,6 +1,6 @@
 import { createSlice } from '@reduxjs/toolkit';
 import type { TQuest } from '../../../types';
-import { fetchQuests } from './quest-thunk';
+import { fetchQuests } from './quests-thunk';
 import type { RootState } from '../../store';
 import { NameSpace } from '../../../const';
 
@@ -42,7 +42,9 @@ export const questsSlice = createSlice({
 export const questsActions = {fetchQuests};
 
 export const selectQuests = (state: RootState) => state[NameSpace.Quests].quests;
+
 export const selectQuestsLoading = (state: RootState) => state[NameSpace.Quests].isQuestsLoading;
+
 export const selectQuestsError = (state: RootState) => state[NameSpace.Quests].isQuestsError;
 
 export default questsSlice.reducer;
