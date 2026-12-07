@@ -8,5 +8,4 @@ export const fetchQuests = createAppAsyncThunk<TQuest[], undefined>(
     const quests = await getQuests(api);
     return quests;
   }
-
 );

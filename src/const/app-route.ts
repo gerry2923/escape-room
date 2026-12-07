@@ -5,6 +5,5 @@ export enum AppRoute {
   Booking = '/quest/:id/booking',
   Contacts = '/contacts',
   Login = '/login',
-  UserBookings = '/user-bookings',
-
+  UserBookings = '/my-quests',
 }

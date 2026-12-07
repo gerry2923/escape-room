@@ -21,7 +21,7 @@ function NotFoundPage(): JSX.Element {
         <small style={{
           margin: '0 auto',
         }}
-        >{'Oooops! Page Not Found'}
+        >{'Ууууупыс! Страничка не найдена!'}
         </small>
       </h1>
 

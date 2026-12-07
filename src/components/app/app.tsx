@@ -14,14 +14,8 @@ import { getToken } from '../../services';
 import { useEffect } from 'react';
 import PrivateRoute from '../private-route';
 import Spinner from '../spinner';
+import { ToastContainer } from 'react-toastify';
 
-
-{/*
-  В AppRoute используем Booking = '/quest/:id/booking, а тут
-  генерируем id из стора по quest.id
-  <Route path={AppRoute.Quest} element={generatePath(AppRoute.Quest, { id: String(quest.id) })} />;
-  import { Route, BrowserRouter, Routes, generatePath } from 'react-router-dom';
-  */}
 
 function App(): JSX.Element {
   const authorizationStatus = useAppSelector(selectAuthorizationStatus);
@@ -43,10 +37,16 @@ function App(): JSX.Element {
         v7_relativeSplatPath: true,
         v7_startTransition: true,
       }}>
+
+         <ToastContainer
+          position="top-right"
+          autoClose={5000}
+          hideProgressBar={false}
+        />
         <Routes>
           <Route path={AppRoute.Main} element={<CatalogPage />} />
           <Route path={AppRoute.Contacts} element={<ContactsPage />} />
-          {/* <Route path={`${AppRoute.Quest}/:id`} element={<QuestPage />} /> */}
+
           <Route path={AppRoute.Quest} element={<QuestPage />} />
 
           <Route path={AppRoute.Login}

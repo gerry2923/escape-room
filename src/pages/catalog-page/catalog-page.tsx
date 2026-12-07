@@ -17,7 +17,8 @@ function CatalogPage(): JSX.Element {
   }, []
   );
 //TODO добавить обработку если не было карточек, ошибка и пр
-  console.log(quests);
+
+
   return (
     <div className="wrapper">
       <Helmet>

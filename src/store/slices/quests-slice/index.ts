@@ -5,4 +5,4 @@ export {
   selectQuests,
   selectQuestsLoading,
   selectQuestsError } from './quests-slice';
-export { fetchQuests } from './quest-thunk';
+export { fetchQuests } from './quests-thunk';
